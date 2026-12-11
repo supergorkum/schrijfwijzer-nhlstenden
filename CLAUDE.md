@@ -234,18 +234,16 @@ commit.
   en `NETLIFY_SITE_ID` zijn nodig omdat de Blobs-store handmatig wordt
   geconfigureerd (patch 09); zonder die twee valt `blobs-store.mjs` terug op
   automatische herkenning.
-- **Toegang via A.I. 2 Business (sinds v0.23.0, 2 november 2026).** Het
-  Netlify-sitewachtwoord staat uit. In plaats daarvan bewaakt
-  `netlify/edge-functions/a2b-poort.js` de site: alleen met een doorgangspas
-  van de portfolio (https://edgar-van-gorkum.netlify.app, ingelogd) kom je
-  binnen; anders stuurt het slot naar het inlogscherm van de portfolio. Bron en
-  uitleg: `portfolio-ai2business/demo-slot/a2b-poort.js` en
-  `ontwerp-doorgang-demos.md`. **Open punt:** de serverfuncties onder
-  `/.netlify/functions/` (onder meer het herschrijven met de Anthropic-sleutel)
-  vallen niet onder dit slot en zijn zonder eigen controle bereikbaar. Edgar
-  heeft dat geaccepteerd; ze krijgen later een eigen controle.
-  Binnen de site zelf zijn er geen wachtwoorden, pincodes of inlogschermen; dat
-  hoort zo te blijven (afspraak van Edgar voor zijn demo's, 1 november 2026).
+- **Open site (sinds v0.24.0, 11 december 2026, verzoek van Edgar).** De A.I. 2
+  Business-poort (`netlify/edge-functions/a2b-poort.js`) is verwijderd, omdat
+  de portfolio niet bereikbaar was en de site daardoor "site not found" gaf.
+  Geen Netlify-sitewachtwoord en geen inlogscherm. **Let op:** de serverfuncties
+  onder `/.netlify/functions/` (onder meer het herschrijven met de
+  Anthropic-sleutel) hebben geen eigen controle, dus wie het adres kent kan
+  AI-aanroepen doen op Edgars kosten. Edgar heeft dat geaccepteerd. Binnen de
+  site zijn er geen wachtwoorden, pincodes of inlogschermen (afspraak van
+  Edgar voor zijn demo's, 1 november 2026). Terugdraaien: v0.23.0 (fb35e01)
+  opnieuw publiceren.
 - Edgars Chrome (Claude in Chrome) is aangemeld op Netlify, maar op
   1 november 2026 NIET op de site zelf: die toonde het wachtwoordscherm. Vul het
   sitewachtwoord nooit zelf in; vraag Edgar zich een keer aan te melden als een

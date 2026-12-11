@@ -42,4 +42,10 @@ export const CHANGELOG = [
     beschrijving:
       "Toegang loopt nu via de portfolio van A.I. 2 Business. Wie daar is ingelogd en op de Schrijfwijzer klikt, komt direct binnen, zonder apart wachtwoord. Een losse link stuurt eerst naar het inlogscherm van de portfolio.",
   },
+  {
+    versie: "0.24.0",
+    datum: "2026-12-11",
+    beschrijving:
+      "De Schrijfwijzer is weer direct open: na het invullen van het adres komt u meteen binnen, zonder inlogscherm en zonder omweg via een portfolio.",
+  },
 ];
